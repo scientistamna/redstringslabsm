@@ -5,8 +5,8 @@ hook: "A model with zero errors. Here is why that number is worthless."
 rank: analyst
 minutes: 40
 tools: "Google Sheets for the demo, and your Case 9 Teachable Machine model for the live check"
-status: soon   # change to live on publish day
-updated: "[date]"
+status: Live
+updated: "2-12-2026"
 # video: "PASTE_YOUTUBE_VIDEO_ID"
 chapters: []
 subtitles: []
