@@ -5,7 +5,7 @@ hook: "Same skills, different outcomes. What happens when a computer learns from
 rank: analyst
 minutes: 40
 tools: "Google Sheets, or LibreOffice Calc"
-status: Live
+status: live
 updated: "2-12-2026"
 # video: "PASTE_YOUTUBE_VIDEO_ID"
 chapters: []
