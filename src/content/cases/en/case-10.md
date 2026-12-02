@@ -5,7 +5,7 @@ hook: "A model that passes your test is not a good model. It is a model you have
 rank: analyst
 minutes: 45
 tools: "Teachable Machine (the same model from Case 9)"
-status: Live
+status: live
 updated: "2-12-2026"
 # video: "PASTE_YOUTUBE_VIDEO_ID"
 chapters: []
