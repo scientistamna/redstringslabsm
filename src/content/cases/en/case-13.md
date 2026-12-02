@@ -5,7 +5,7 @@ hook: "A detector is about to decide whether you are a faker. It does not always
 rank: analyst
 minutes: 35
 tools: "The Faker Detector page on this site (no sign-up, runs in your browser)"
-status: Live
+status: live
 updated: "2-12-2026"
 # video: "PASTE_YOUTUBE_VIDEO_ID"
 chapters: []
