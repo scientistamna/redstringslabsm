@@ -5,8 +5,8 @@ hook: "This answer sounds completely sure of itself. Sounding sure is not the sa
 rank: analyst
 minutes: 45
 tools: "Any chatbot you are allowed to use, on your own adult account, or a social post or article instead. Plus the Interrogation Log."
-status: soon   # change to live on publish day
-updated: "[date]"
+status: Live
+updated: "2-12-2026"
 # video: "PASTE_YOUTUBE_VIDEO_ID"
 chapters: []
 subtitles: []
